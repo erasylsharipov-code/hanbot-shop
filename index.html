@@ -192,7 +192,7 @@
 
   <main id="orders" hidden></main>
 </div>
-<div style="text-align:center;font-size:10px;opacity:.35;padding:8px 0 4px">v4</div>
+<div style="text-align:center;font-size:10px;opacity:.35;padding:8px 0 4px">v5</div>
 <div class="cta" id="cta"><button type="button" id="ctaBtn"></button></div>
 
 <script>
@@ -412,7 +412,7 @@
         <div class="labels">${["s1", "s2", "s3", "s4"].map((k, i) => `<span class="${i <= step ? "on" : ""}">${T(k)}</span>`).join("")}</div>`;
       const p = ph.replace(/^\+7(\d{3})(\d{3})(\d{2})(\d{2})$/, "+7 $1 $2 $3 $4");
       return `<div class="order">
-        <div class="h"><span class="id">${T("order")} #${id}</span><span class="when">${when}</span></div>
+        <div class="h"><span class="id">${T("order")}</span><span class="when">${when}</span></div>
         <div class="what"><span class="dot" style="background:${th.dot};color:${th.dotInk}">${th.ch}</span>
           ${op.name} · ${gb} ГБ → ${p}<span class="amt">${fmt(amount)} ₸</span></div>
         ${bars}
